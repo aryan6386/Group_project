@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchvision
+numpy
+pillow
+pydantic
+python-multipart
+python-dotenv
